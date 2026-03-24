@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ARC Property Management LTD | Reliable Construction & Real Estate</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        corpNavy: '#1e305e', // Dark blue from logo
+                        corpBlue: '#0099da', // Light blue from logo
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .hero-bg {
+            background: linear-gradient(rgba(30, 48, 94, 0.85), rgba(30, 48, 94, 0.85)), url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans text-gray-900">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20">
+                <div class="flex items-center">
+                    <span class="text-corpNavy font-bold text-2xl tracking-tighter">ARC <span class="text-corpBlue font-bold">PROPERTY</span> MANAGEMENT LTD</span>
+                </div>
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="hover:text-corpBlue font-medium transition">Home</a>
+                    <a href="#about" class="hover:text-corpBlue font-medium transition">About</a>
+                    <a href="#services" class="hover:text-corpBlue font-medium transition">Services</a>
+                    <a href="#projects" class="hover:text-corpBlue font-medium transition">Projects</a>
+                    <a href="#contact" class="bg-corpNavy text-white px-6 py-2 rounded-md hover:bg-corpBlue transition">Contact Us</a>
+                </div>
+                <!-- Mobile Button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-button" class="text-corpNavy focus:outline-none">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 px-4 pt-2 pb-6 space-y-2">
+            <a href="#home" class="block py-2 hover:text-corpBlue">Home</a>
+            <a href="#about" class="block py-2 hover:text-corpBlue">About</a>
+            <a href="#services" class="block py-2 hover:text-corpBlue">Services</a>
+            <a href="#projects" class="block py-2 hover:text-corpBlue">Projects</a>
+            <a href="#contact" class="block py-2 text-corpNavy font-bold">Contact Us</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-bg h-screen flex items-center justify-center text-center text-white px-4">
+        <div class="max-w-4xl">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6">Reliable Property Management & Construction Solutions</h1>
+            <p class="text-lg md:text-xl mb-10 text-gray-200">Delivering excellence in Civil Works, Building Construction, and Real Estate across Malawi.</p>
+            <div class="flex flex-col md:flex-row justify-center gap-4">
+                <a href="#services" class="bg-corpBlue text-white px-8 py-4 rounded-md font-bold hover:bg-white hover:text-corpNavy transition shadow-lg">Our Services</a>
+                <a href="#contact" class="border-2 border-white text-white px-8 py-4 rounded-md font-bold hover:bg-white hover:text-corpNavy transition">Contact Us</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-corpBlue font-bold text-sm uppercase tracking-widest mb-2">Who We Are</h2>
+                    <h3 class="text-3xl md:text-4xl font-bold mb-6 text-gray-800">Your Trusted Partner in Property & Construction</h3>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        ARC Property Management LTD is a multi-disciplinary firm dedicated to providing top-tier solutions in the property and construction sectors. Founded on the principles of integrity and excellence, we bridge the gap between vision and reality.
+                    </p>
+                    <div class="grid grid-cols-2 gap-6 mb-8">
+                        <div>
+                            <h4 class="font-bold text-corpNavy">Our Mission</h4>
+                            <p class="text-sm text-gray-500">To deliver reliable and professional property and construction services that exceed client expectations.</p>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-corpNavy">Our Vision</h4>
+                            <p class="text-sm text-gray-500">To become the most trusted property and construction company in Malawi and beyond.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="bg-gray-100 h-64 rounded-lg flex items-center justify-center p-6 text-center shadow-sm">
+                        <div>
+                            <i class="fa-solid fa-medal text-4xl text-corpBlue mb-4"></i>
+                            <p class="font-bold">Quality Work</p>
+                        </div>
+                    </div>
+                    <div class="bg-corpNavy h-64 rounded-lg flex items-center justify-center p-6 text-center text-white shadow-sm">
+                        <div>
+                            <i class="fa-solid fa-users text-4xl mb-4 text-corpBlue"></i>
+                            <p class="font-bold">Client Satisfaction</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-16 text-gray-800">Our Professional Services</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition border-b-4 border-corpBlue">
+                    <i class="fa-solid fa-building-user text-4xl text-corpNavy mb-6"></i>
+                    <h3 class="text-xl font-bold mb-4">Property Management</h3>
+                    <p class="text-gray-600 mb-6">Comprehensive oversight of residential and commercial properties, ensuring value retention and tenant satisfaction.</p>
+                    <ul class="text-left text-sm text-gray-500 space-y-2 mb-6">
+                        <li><i class="fa-solid fa-check text-corpBlue mr-2"></i>Tenant Relations</li>
+                        <li><i class="fa-solid fa-check text-corpBlue mr-2"></i>Facility Maintenance</li>
+                    </ul>
+                    <a href="#contact" class="text-corpNavy font-bold hover:text-corpBlue">Inquire Now &rarr;</a>
+                </div>
+                <!-- Service 2 -->
+                <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition border-b-4 border-corpBlue">
+                    <i class="fa-solid fa-house-chimney text-4xl text-corpNavy mb-6"></i>
+                    <h3 class="text-xl font-bold mb-4">Real Estate</h3>
+                    <p class="text-gray-600 mb-6">Professional brokerage and consultancy services for buying, selling, and leasing premium properties.</p>
+                    <ul class="text-left text-sm text-gray-500 space-y-2 mb-6">
+                        <li><i class="fa-solid fa-check text-corpBlue mr-2"></i>Market Analysis</li>
+                        <li><i class="fa-solid fa-check text-corpBlue mr-2"></i>Property Sourcing</li>
+                    </ul>
+                    <a href="#contact" class="text-corpNavy font-bold hover:text-corpBlue">Inquire Now &rarr;</a>
+                </div>
+                <!-- Service 3 -->
+                <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition border-b-4 border-corpBlue">
+                    <i class="fa-solid fa-trowel-bricks text-4xl text-corpNavy mb-6"></i>
+                    <h3 class="text-xl font-bold mb-4">Building Construction</h3>
+                    <p class="text-gray-600 mb-6">Turning blueprints into reality with high-quality materials and expert craftsmanship for all scales.</p>
+                    <ul class="text-left text-sm text-gray-500 space-y-2 mb-6">
+                        <li><i class="fa-solid fa-check text-corpBlue mr-2"></i>Residential Builds</li>
+                        <li><i class="fa-solid fa-check text-corpBlue mr-2"></i>Renovations</li>
+                    </ul>
+                    <a href="#contact" class="text-corpNavy font-bold hover:text-corpBlue">Inquire Now &rarr;</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl md:text-4xl font-bold mb-4 text-gray-800">Featured Projects</h2>
+            <p class="text-gray-600 mb-12">A glimpse into our portfolio of excellence across Malawi.</p>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project 1 -->
+                <div class="group overflow-hidden rounded-lg shadow-lg relative">
+                    <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Building Construction" class="w-full h-64 object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-corpNavy to-transparent opacity-90 p-6 flex flex-col justify-end">
+                        <h4 class="text-white font-bold text-xl">Commercial Complex</h4>
+                        <p class="text-gray-200 text-sm">Building Construction | Blantyre</p>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="group overflow-hidden rounded-lg shadow-lg relative">
+                    <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Maintenance" class="w-full h-64 object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-corpNavy to-transparent opacity-90 p-6 flex flex-col justify-end">
+                        <h4 class="text-white font-bold text-xl">Executive Residence</h4>
+                        <p class="text-gray-200 text-sm">Property Maintenance | Lilongwe</p>
+                    </div>
+                </div>
+                <!-- Project 3 - Updated Image -->
+                <div class="group overflow-hidden rounded-lg shadow-lg relative">
+                    <img src="https://images.unsplash.com/photo-1518384401463-d3876063c195?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Landscaping" class="w-full h-64 object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-corpNavy to-transparent opacity-90 p-6 flex flex-col justify-end">
+                        <h4 class="text-white font-bold text-xl">Corporate Gardens</h4>
+                        <p class="text-gray-200 text-sm">Landscaping | Blantyre</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white rounded-3xl shadow-xl overflow-hidden grid md:grid-cols-2">
+                <!-- Contact Info -->
+                <div class="bg-corpNavy p-12 text-white">
+                    <h2 class="text-3xl font-bold mb-8">Get In Touch</h2>
+                    <p class="mb-8 text-blue-100">Have a project in mind? Contact ARC Property Management LTD for a professional consultation.</p>
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <i class="fa-solid fa-location-dot mt-1 mr-4 text-xl text-corpBlue"></i>
+                            <p>P.O. Box 31945, Chichiri, Blantyre 3, Malawi</p>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fa-solid fa-phone mt-1 mr-4 text-xl text-corpBlue"></i>
+                            <p>+265 881 516 654 | +265 993 809 303</p>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fa-solid fa-envelope mt-1 mr-4 text-xl text-corpBlue"></i>
+                            <p>arcpropertymgt.ltd@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="mt-12">
+                        <a href="https://wa.me/265881516000" class="inline-flex items-center bg-green-500 hover:bg-green-600 px-6 py-3 rounded-full font-bold transition">
+                            <i class="fa-brands fa-whatsapp mr-2 text-xl"></i> Chat on WhatsApp
+                        </a>
+                    </div>
+                </div>
+                <!-- Contact Form -->
+                <div class="p-12">
+                    <form action="#" class="space-y-4">
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-sm font-bold mb-1">Name</label>
+                                <input type="text" placeholder="John Doe" class="w-full px-4 py-2 border rounded-md focus:outline-none focus:ring-2 focus:ring-corpBlue">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-bold mb-1">Email</label>
+                                <input type="email" placeholder="john@example.com" class="w-full px-4 py-2 border rounded-md focus:outline-none focus:ring-2 focus:ring-corpBlue">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold mb-1">Service Required</label>
+                            <select class="w-full px-4 py-2 border rounded-md focus:outline-none focus:ring-2 focus:ring-corpBlue">
+                                <option>Property Management</option>
+                                <option>Real Estate</option>
+                                <option>Construction</option>
+                                <option>Civil Works</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold mb-1">Message</label>
+                            <textarea rows="4" placeholder="How can we help you?" class="w-full px-4 py-2 border rounded-md focus:outline-none focus:ring-2 focus:ring-corpBlue"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-corpNavy text-white font-bold py-3 rounded-md hover:bg-corpBlue transition shadow-lg">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="mb-8">
+                <span class="text-white font-bold text-2xl">ARC <span class="text-corpBlue">PROPERTY</span> MANAGEMENT LTD</span>
+            </div>
+            <p class="mb-8">&copy; 2022 ARC Property Management LTD. All Rights Reserved.</p>
+            <div class="flex justify-center space-x-6">
+                <a href="#" class="hover:text-white transition"><i class="fa-brands fa-facebook-f text-xl"></i></a>
+                <a href="#" class="hover:text-white transition"><i class="fa-brands fa-linkedin-in text-xl"></i></a>
+                <a href="#" class="hover:text-white transition"><i class="fa-brands fa-instagram text-xl"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const btn = document.getElementById('mobile-menu-button');
+        const menu = document.getElementById('mobile-menu');
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
